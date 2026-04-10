@@ -7,7 +7,7 @@ public class lev31 {
         System.out.print("Enter a number: ");
         long number = sc.nextLong();
 
-        // Array to store frequency of digits 0–9
+
         int[] freq = new int[10];
 
         // Process digits
@@ -17,7 +17,7 @@ public class lev31 {
             number /= 10;
         }
 
-        // Display frequencies
+
         System.out.println("\nDigit frequencies:");
         for (int i = 0; i < freq.length; i++) {
             if (freq[i] > 0) {
